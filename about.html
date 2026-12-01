@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="en" data-theme="dark"><head>
+  <!-- Google Analytics (GA4): loads ONLY after the visitor accepts in the consent banner below. No Google requests or cookies happen before that. -->
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    window.__gaLoad = function(){
+      if (window.__gaLoaded) return;
+      window.__gaLoaded = true;
+      var s = document.createElement("script");
+      s.async = true;
+      s.src = "https://www.googletagmanager.com/gtag/js?id=G-QD25LKXJTJ";
+      document.head.appendChild(s);
+      gtag("js", new Date());
+      gtag("config", "G-QD25LKXJTJ");
+    };
+    if (localStorage.getItem("ga-consent") === "granted") { window.__gaLoad(); }
+  </script>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>About | Kareem Metwally</title><meta name="description" content="Marketing lead turned AI film and campaign director.">
+<link rel="icon" type="image/svg+xml" href="favicon.svg"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0b0b0c;--bg2:#131315;--fg:#f3f0e9;--mut:#a9a59b;--line:#2a2a2d;--ac:#e3c17e;--ac2:#f0d9a6;--card:#151517}
+[data-theme=light]{--bg:#fafaf7;--bg2:#f0eee8;--fg:#141414;--mut:#5d5a54;--line:#d9d6cd;--ac:#a97a22;--ac2:#8c6418;--card:#fff}
+*{box-sizing:border-box}.mk{width:40px;height:40px;margin-right:12px;flex:none;color:var(--fg)}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--fg);font:400 16px/1.6 Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}img,video{max-width:100%;display:block}
+.wrap{max-width:1200px;margin:0 auto;padding:0 28px}
+header{position:sticky;top:0;z-index:50;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:78px}
+.logo{display:flex;align-items:center;white-space:nowrap;font:italic 400 26px 'Instrument Serif',Georgia,serif;letter-spacing:.2px}.logo b{font-style:normal;font-family:Inter;font-weight:600;font-size:13px;letter-spacing:.2em;color:var(--ac);margin-left:8px}
+nav ul{display:flex;gap:22px;list-style:none;margin:0;padding:0;align-items:center;font-weight:500;font-size:14.5px}
+nav a:hover{color:var(--ac)}
+.btn{display:inline-flex;align-items:center;gap:12px;border:1px solid var(--fg);padding:13px 22px;font-weight:500;font-size:14.5px;transition:.2s}
+.btn:hover{background:var(--fg);color:var(--bg)}
+.tog{background:none;border:1px solid var(--line);color:var(--fg);width:38px;height:38px;border-radius:50%;cursor:pointer;font-size:15px}
+.eyebrow{font-size:12px;letter-spacing:.18em;text-transform:uppercase;font-weight:600}
+h1.hero{font:400 clamp(48px,8.4vw,116px)/.98 Inter;letter-spacing:-.045em;margin:0}
+h1.hero em{display:block;line-height:.92;margin-top:.06em}
+h1.hero em,h2 em,.big em{font:italic 400 1.04em 'Instrument Serif',Georgia,serif;color:var(--ac);letter-spacing:-.01em}
+h1.hero em{line-height:.95}
+.hero-row{display:grid;grid-template-columns:1.7fr 1fr;gap:60px;align-items:end;padding:72px 0 56px}
+.hero-row p{color:var(--mut);font-size:18px;margin:0 0 22px}
+.link{display:inline-block;border-bottom:1px solid var(--fg);padding-bottom:6px;font-weight:600;font-size:14.5px}
+.sec{padding:34px 0 70px}.sechead{display:flex;justify-content:space-between;border-top:1px solid var(--line);padding:22px 0 26px;font-size:12px;letter-spacing:.16em;text-transform:uppercase;font-weight:600}
+.sechead span:last-child{color:var(--mut);letter-spacing:.02em;text-transform:none;font-weight:400;font-size:13px}
+h2{font:400 clamp(38px,5.4vw,72px)/1.02 Inter;letter-spacing:-.04em;margin:0 0 18px}
+.lead{color:var(--mut);max-width:640px;font-size:17px;margin:0 0 36px}
+.tile{position:relative;overflow:hidden;background:#000;cursor:pointer;display:block}
+.tile video,.tile img{width:100%;height:100%;object-fit:cover;transition:transform .8s}
+.tile:hover video,.tile:hover img{transform:scale(1.04)}
+.tile .cap{position:absolute;left:0;right:0;bottom:0;padding:48px 20px 18px;background:linear-gradient(transparent,rgba(0,0,0,.78));color:#fff;font-weight:600;font-size:15px}
+.tile .dur{position:absolute;top:12px;right:12px;background:rgba(0,0,0,.6);color:#fff;font-size:11.5px;padding:3px 7px}
+.tile .tag{position:absolute;top:14px;left:14px;background:rgba(0,0,0,.6);color:#fff;font-size:11px;letter-spacing:.1em;padding:6px 10px;text-transform:uppercase;font-weight:600}
+.feat{display:grid;grid-template-columns:2fr 1fr;gap:20px}.feat .big{aspect-ratio:16/10}.feat .side{display:grid;gap:20px}.feat .side .tile{aspect-ratio:16/9.4}
+.meta{display:flex;justify-content:space-between;align-items:center;margin:22px 0 10px;gap:20px;flex-wrap:wrap}
+.meta h3{font:400 32px Inter;letter-spacing:-.03em;margin:0}.meta small{display:block;color:var(--mut);letter-spacing:.14em;font-size:11.5px;text-transform:uppercase}
+.sub{font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--mut);margin:46px 0 18px;font-weight:600}
+.grid4{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}.grid4 .tile{aspect-ratio:16/10}
+.grid6{display:grid;grid-template-columns:repeat(6,1fr);gap:14px}.grid6 .tile{aspect-ratio:4/5}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1px;background:var(--line);border:1px solid var(--line)}
+.kpi{background:var(--card);padding:26px}.kpi small{color:var(--mut);font-size:12px;letter-spacing:.12em;text-transform:uppercase}
+.kpi b{display:block;font:400 46px/1.1 Inter;letter-spacing:-.04em;margin:10px 0 4px}.kpi span{font-size:13px;color:var(--ac)}
+.panel{background:var(--card);border:1px solid var(--line);padding:26px;margin-top:20px}
+.panel h4{margin:0 0 4px;font-size:15px}.panel p{margin:0 0 16px;color:var(--mut);font-size:13px}
+.two{display:grid;grid-template-columns:1.3fr 1fr;gap:20px}
+.badge{display:inline-block;border:1px solid var(--ac);color:var(--ac);font-size:11px;letter-spacing:.12em;text-transform:uppercase;padding:5px 10px;margin-bottom:18px;font-weight:600}
+.note{color:var(--mut);font-size:13px;margin-top:14px}
+.ad{position:relative;aspect-ratio:4/5;overflow:hidden;color:#fff}.ad img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.ad .ov{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:flex-end;padding:22px;background:linear-gradient(transparent 35%,rgba(0,0,0,.78))}
+.ad h5{font:italic 400 34px/1.05 'Instrument Serif',serif;margin:0 0 6px}.ad p{margin:0 0 12px;font-size:13px;opacity:.85}.ad i{font-style:normal;align-self:flex-start;background:var(--ac);color:#111;font-weight:600;font-size:12px;padding:8px 14px}
+.ba{position:relative;aspect-ratio:1/1;overflow:hidden;user-select:none;touch-action:pan-y}
+.ba .layer{position:absolute;inset:0;display:grid;grid-template-columns:repeat(3,1fr);gap:3px;background:#000}
+.ba .layer img{width:100%;height:100%;object-fit:cover}
+.ba .before{clip-path:inset(0 50% 0 0)}
+.ba .before img{filter:grayscale(.5) contrast(.8) brightness(.9) saturate(.5) hue-rotate(35deg)}
+.ba .before img:nth-child(3n+1){transform:scale(1.15) rotate(-2deg)}.ba .before img:nth-child(3n+2){filter:sepia(.8) blur(.6px) brightness(.8)}.ba .before img:nth-child(4n){filter:hue-rotate(160deg) contrast(1.2)}
+.ba .after img{filter:contrast(1.08) saturate(1.05)}
+.ba input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize;margin:0}
+.ba .bar{position:absolute;top:0;bottom:0;left:50%;width:2px;background:#fff;pointer-events:none}
+.ba .bar:after{content:'↔';position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:38px;height:38px;border-radius:50%;background:#fff;color:#111;display:grid;place-items:center}
+.ba .lab{position:absolute;top:10px;font-size:10.5px;letter-spacing:.14em;background:rgba(0,0,0,.65);color:#fff;padding:4px 8px;z-index:2}
+.marks{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line)}
+.mark{background:var(--card);aspect-ratio:3/2;display:grid;place-items:center;text-align:center;padding:20px}.mark small{color:var(--mut);display:block;font-size:11px;letter-spacing:.14em;margin-top:6px}
+.cta{padding:90px 0;border-top:1px solid var(--line);text-align:center}
+.cta h2{font-size:clamp(44px,7vw,100px)}.cta .eyebrow{color:var(--mut);margin-bottom:22px}
+.cta .row{display:flex;gap:16px;justify-content:center;flex-wrap:wrap;margin-top:30px;align-items:center}
+.btn.fill{background:var(--ac);border-color:var(--ac);color:#111;font-weight:600}.btn.fill:hover{background:var(--fg);border-color:var(--fg);color:var(--bg)}
+footer{border-top:1px solid var(--line);padding:26px 0 40px;color:var(--mut);font-size:13px}footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
+footer a:hover{color:var(--ac)}
+.modal{position:fixed;inset:0;background:rgba(0,0,0,.92);z-index:200;display:none;place-items:center;padding:20px}.modal.on{display:grid}
+.modal video{max-height:86vh;max-width:92vw;background:#000}.modal button{position:absolute;top:18px;right:22px;background:none;border:0;color:#fff;font-size:34px;cursor:pointer}
+.svc{display:grid;grid-template-columns:90px 1fr 1.2fr;gap:40px;border-top:1px solid var(--line);padding:46px 0}.svc .n{font:italic 400 54px 'Instrument Serif',serif;color:var(--ac)}.svc h3{font:400 38px/1.05 Inter;letter-spacing:-.035em;margin:0 0 12px}.svc p{color:var(--mut);margin:0}.svc ul{margin:0;padding-left:18px;color:var(--mut)}.svc li{margin:6px 0}
+.about{display:grid;grid-template-columns:1fr 1.4fr;gap:70px;padding:70px 0;align-items:start}.about img{width:100%;aspect-ratio:4/5;object-fit:cover}
+.about .q{font:400 clamp(30px,3.6vw,50px)/1.08 Inter;letter-spacing:-.035em;margin:0 0 26px}
+.tl{border-top:1px solid var(--line)}.tl div{display:grid;grid-template-columns:200px 1fr;gap:30px;border-bottom:1px solid var(--line);padding:20px 0}.tl small{color:var(--mut)}.tl b{display:block;font-size:18px}.tl span{color:var(--mut);font-size:14.5px}
+.chips{display:flex;flex-wrap:wrap;gap:10px}.chips span{border:1px solid var(--line);padding:8px 14px;font-size:13.5px;color:var(--mut)}
+@media(max-width:900px){nav ul li.hide{display:none}.hero-row,.feat,.two,.about,.svc{grid-template-columns:1fr;gap:24px}.grid4{grid-template-columns:1fr 1fr}.grid6{grid-template-columns:repeat(2,1fr)}.grid3,.kpis{grid-template-columns:1fr 1fr}.marks{grid-template-columns:1fr 1fr}.tl div{grid-template-columns:1fr;gap:4px}.wrap{padding:0 18px}.nav{height:66px}}
+@media(max-width:560px){.logo{font-size:21px}.grid3,.kpis,.grid4{grid-template-columns:1fr}.logo b{display:none}}
+</style>
+<script>try{var t=localStorage.getItem('theme');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+</head><body><header><div class="wrap nav">
+<a class="logo" href="index.html"><svg class="mk" viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="gg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="var(--ac2)"/><stop offset="1" stop-color="var(--ac)"/></linearGradient></defs><rect x="2" y="2" width="60" height="60" rx="16" fill="none" stroke="url(#gg)" stroke-width="2.5"/><path d="M15 17v30M15 32 28 17M15 32l13 15" fill="none" stroke="url(#gg)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M35 47V17l9.5 17L54 17v30" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M41 37.5 49 42 41 46.5z" fill="url(#gg)"/></svg><span>Kareem Metwally</span><b>AI FILMS</b></a>
+<nav><ul><li><a href="index.html#films" style="">Work</a></li><li><a href="about.html" style="color:var(--ac)">About</a></li><li><a href="services.html" style="">Services</a></li>
+<li><button class="tog" id="tog" aria-label="Switch light or dark"><svg width="16" height="16" viewBox="0 0 16 16"><circle cx="8" cy="8" r="6.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M8 1.5a6.5 6.5 0 0 1 0 13z" fill="currentColor"/></svg></button></li>
+<li><a class="btn" href="https://wa.me/971521251574?text=Hello%20Kareem%2C%20I%20saw%20your%20website.">Contact <span>→</span></a></li></ul></nav></div></header>
+<main><div class="wrap"><div class="about"><img src="img/portrait.jpg" alt="Portrait of Kareem Metwally">
+<div><div class="eyebrow" style="margin-bottom:26px;color:var(--ac)">About</div>
+<div class="q">Telling stories <em style="font:italic 400 1.04em 'Instrument Serif';color:var(--ac)">through marketing.</em></div>
+<p class="lead">I have worked in marketing and sales for 10+ years across Egypt and the UAE, and created 1,000+ designs, logos and videos, building campaigns, customer journeys and the teams behind them. Now I direct AI films and creative campaigns that carry that same discipline: a clear idea, a strong look, and a reason for the viewer to act.</p>
+<p class="lead" style="margin-bottom:34px">I turn strategy into bold brands, smart campaigns and digital experiences that move people.</p>
+<a class="btn fill" href="https://wa.me/971521251574?text=Hello%20Kareem%2C%20I%20saw%20your%20website.">Talk on WhatsApp ↗</a> &nbsp; <a class="link" href="Kareem_Metwally_CV.pdf">Download CV</a></div></div>
+<div class="sechead"><span>Experience</span><span></span></div>
+<div class="tl">
+<div><small>Apr 2023 – Present</small><p style="margin:0"><b>Head of Marketing</b><span>Top Level Medical Center. Marketing, telesales, customer service and reception.</span></p></div>
+<div><small>Jan 2023 – Apr 2023</small><p style="margin:0"><b>Marketing Coordinator</b><span>Top Level Medical Center</span></p></div>
+<div><small>Jul 2020 – Jan 2023</small><p style="margin:0"><b>Marketing Executive</b><span>SGS General Services LLC. Multi-channel campaigns and promotions.</span></p></div>
+<div><small>May 2018 – May 2020</small><p style="margin:0"><b>Marketing Specialist</b><span>Emirates Transport. Content and audience targeting.</span></p></div>
+<div><small>Mar 2016 – Apr 2018</small><p style="margin:0"><b>Sales Specialist</b><span>PolyeePlast. Customer follow-up and sales support.</span></p></div></div>
+<div class="sechead" style="margin-top:60px"><span>Tools &amp; training</span><span></span></div>
+<div class="chips" style="padding-bottom:20px"><span>Meta Ads Manager</span><span>Google Ads</span><span>TikTok Ads</span><span>Snapchat Ads</span><span>Google Analytics</span><span>HubSpot CRM</span><span>Looker Studio</span><span>WhatsApp API</span><span>Google Tag Manager</span><span>Meta Pixel</span></div>
+<div class="chips" style="padding-bottom:80px"><span>Google certified</span><span>HubSpot certified</span><span>Meta Certified Digital Marketing Associate</span><span>Digital Marketing Institute</span><span>Bachelor's, Mansoura University</span><span>Arabic · English · French (basic)</span></div>
+</div><section class="cta"><div class="wrap"><div class="eyebrow">Have a project in mind?</div>
+<h2>Let's make something <em>people finish watching.</em></h2>
+<p class="lead" style="margin:0 auto">A brand to launch. A campaign that needs a spark. Or a film idea you can't shake.</p>
+<div class="row"><a class="btn fill" href="https://wa.me/971521251574?text=Hello%20Kareem%2C%20I%20saw%20your%20website.">Let's talk on WhatsApp ↗</a><a href="mailto:kareem_metwally@yahoo.com" class="link">kareem_metwally@yahoo.com</a></div></div></section></main><footer><div class="wrap"><span style="display:flex;align-items:center;gap:10px"><svg class="mk" style="width:26px;height:26px;margin:0" viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="gf" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="var(--ac2)"/><stop offset="1" stop-color="var(--ac)"/></linearGradient></defs><rect x="2" y="2" width="60" height="60" rx="16" fill="none" stroke="url(#gf)" stroke-width="2.5"/><path d="M15 17v30M15 32 28 17M15 32l13 15" fill="none" stroke="url(#gf)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M35 47V17l9.5 17L54 17v30" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M42.5 45.5 50 40.5 42.5 35.5z" fill="url(#gf)" transform="translate(-1 6) scale(.7)" opacity="0"/></svg>© 2026 Kareem Metwally</span>
+<span><a href="https://www.linkedin.com/in/kmetwally1">LinkedIn</a> &nbsp;·&nbsp; <a href="https://wa.me/971521251574?text=Hello%20Kareem%2C%20I%20saw%20your%20website.">WhatsApp</a> &nbsp;·&nbsp; <a href="mailto:kareem_metwally@yahoo.com">Email</a> &nbsp;·&nbsp; <a href="Kareem_Metwally_CV.pdf">CV</a> &nbsp;·&nbsp; <button id="privacy-settings" style="background:none;border:0;color:inherit;cursor:pointer;font:inherit;padding:0">Privacy</button></span></div></footer>
+<div class="modal" id="modal"><button aria-label="Close">×</button><video controls playsinline loop></video></div>
+<script>
+document.getElementById('tog').onclick=function(){var d=document.documentElement,n=d.dataset.theme==='dark'?'light':'dark';d.dataset.theme=n;try{localStorage.setItem('theme',n)}catch(e){}};
+var m=document.getElementById('modal'),mv=m.querySelector('video');
+document.querySelectorAll('[data-play]').forEach(function(t){t.addEventListener('click',function(){mv.src=t.dataset.play;m.classList.add('on');mv.play()})});
+function cl(){m.classList.remove('on');mv.pause();mv.removeAttribute('src')}
+m.querySelector('button').onclick=cl;m.onclick=function(e){if(e.target===m)cl()};document.addEventListener('keydown',function(e){if(e.key==='Escape')cl()});
+document.querySelectorAll('.ba').forEach(function(b){var r=b.querySelector('input'),be=b.querySelector('.before'),bar=b.querySelector('.bar');function u(){be.style.clipPath='inset(0 '+(100-r.value)+'% 0 0)';bar.style.left=r.value+'%'}r.addEventListener('input',u);u()});
+document.querySelectorAll('.tile video').forEach(function(v){v.muted=true;v.play().catch(function(){})});
+</script>
+<script src="https://mysitegptassistant.com/widget.js" data-bot-id="8e0ba8d3-a5a0-49cf-b7a9-ae77e7ac9e54" data-brand-color="#E3C17E" async></script>
+<style>
+#consent-banner{position:fixed;left:20px;bottom:20px;z-index:2147483647;max-height:80vh;overflow:auto;max-width:460px;background:#141414;border:1px solid #e3c17e;border-radius:14px;padding:22px 24px;box-shadow:0 10px 34px rgba(0,0,0,.6);color:#e8e6e1;font:15px/1.6 Inter,Arial,sans-serif;display:none}
+#consent-banner.show{display:block}
+#consent-banner h3{margin:0 0 8px;font:600 17px Playfair Display,Georgia,serif;color:#e3c17e}
+#consent-banner p{margin:0 0 14px;color:#cfccc4;font-size:14px}
+#consent-banner a{color:#e3c17e}
+.consent-actions{display:flex;gap:12px}
+.consent-actions button{flex:1;padding:12px 10px;border-radius:8px;font:600 14px Inter,Arial,sans-serif;cursor:pointer;border:1px solid #e3c17e}
+#consent-accept{background:#e3c17e;color:#161616}
+#consent-decline{background:transparent;color:#e3c17e}
+body.consent-open #mysitegpt-widget,body.consent-open #nl-badge-frame,body.consent-open .wa-float{display:none !important}
+.privacy-link{background:none;border:none;color:#e3c17e;font:inherit;cursor:pointer;text-decoration:underline;padding:0}
+@media(max-width:520px){#consent-banner{left:12px;right:12px;bottom:12px;max-width:none}.consent-actions{flex-direction:column}}
+</style>
+<div id="consent-banner" role="dialog" aria-labelledby="consent-title" aria-live="polite">
+  <h3 id="consent-title">Analytics consent</h3>
+  <p>This site uses Google Analytics to count visits. If you accept, Google (Alphabet) receives your IP address, device and browsing information on my behalf, and Google Analytics cookies are stored on your device. If you decline, no analytics data is sent to Google and no analytics cookies are set. You can change your choice anytime from "Privacy settings" at the bottom of this page. Questions: <a href="mailto:kareem_metwally@yahoo.com">kareem_metwally@yahoo.com</a>.</p>
+  <div class="consent-actions">
+    <button type="button" id="consent-accept">Accept analytics</button>
+    <button type="button" id="consent-decline">Decline</button>
+  </div>
+</div>
+<script>
+(function(){
+  var KEY = "ga-consent";
+  var banner = document.getElementById("consent-banner");
+  function choice(){ try { return localStorage.getItem(KEY); } catch(e){ return null; } }
+  function save(v){ try { localStorage.setItem(KEY, v); } catch(e){} }
+  function deleteGaCookies(){
+    var found = document.cookie.split(";").map(function(c){ return c.split("=")[0].trim(); }).filter(function(n){ return n.indexOf("_ga") === 0; });
+    var names = found.length ? found : ["_ga", "_ga_QD25LKXJTJ"];
+    var parts = location.hostname.split(".");
+    var domains = [];
+    for (var i = 0; i < parts.length - 1; i++) { var d = parts.slice(i).join("."); domains.push(d); domains.push("." + d); }
+    names.forEach(function(n){
+      domains.forEach(function(d){
+        document.cookie = n + "=; expires=Thu, 01 Jan 1970 00:00:00 GMT; path=/; domain=" + d;
+        document.cookie = n + "=; expires=Thu, 01 Jan 1970 00:00:00 GMT; path=/";
+      });
+    });
+  }
+  function show(){ banner.classList.add("show"); document.body.classList.add("consent-open"); }
+  function hide(){ banner.classList.remove("show"); document.body.classList.remove("consent-open"); }
+  document.getElementById("consent-accept").addEventListener("click", function(){
+    save("granted");
+    hide();
+    if (window.__gaLoad) window.__gaLoad();
+  });
+  document.getElementById("consent-decline").addEventListener("click", function(){
+    save("denied");
+    hide();
+    deleteGaCookies();
+    if (window.__gaLoaded) { location.reload(); }
+  });
+  var settingsBtn = document.getElementById("privacy-settings");
+  if (settingsBtn) { settingsBtn.addEventListener("click", function(){ show(); }); }
+  if (choice() === "denied") { deleteGaCookies(); setTimeout(deleteGaCookies, 3000); }
+  if (choice() === null) { show(); }
+})();
+</script>
+</body></html>
